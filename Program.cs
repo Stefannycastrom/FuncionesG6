@@ -7,3 +7,8 @@
 
 int num1, num2, resultado;
 string opcion;
+//miguel
+int multipli (int num1, int num2)
+{
+    return num1 * num2;
+}
