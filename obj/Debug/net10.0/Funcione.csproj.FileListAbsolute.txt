@@ -1,0 +1,15 @@
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\bin\Debug\net10.0\Funcione.exe
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\bin\Debug\net10.0\Funcione.deps.json
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\bin\Debug\net10.0\Funcione.runtimeconfig.json
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\bin\Debug\net10.0\Funcione.dll
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\bin\Debug\net10.0\Funcione.pdb
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.AssemblyInfoInputs.cache
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.AssemblyInfo.cs
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.csproj.CoreCompileInputs.cache
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.sourcelink.json
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.dll
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\refint\Funcione.dll
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.pdb
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\Funcione.genruntimeconfig.cache
+C:\Users\johan\Downloads\Nueva carpeta\FuncionesG6\obj\Debug\net10.0\ref\Funcione.dll
