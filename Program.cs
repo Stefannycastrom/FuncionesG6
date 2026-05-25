@@ -7,3 +7,9 @@
 
 int num1, num2, resultado;
 string opcion;
+
+//resta-Marcelo
+int resta (int num1, int num2)
+{
+    return num1 - num2;
+}
